@@ -44,6 +44,7 @@
       .tools{display:grid;grid-template-columns:1fr 1fr;gap:7px 10px;margin-bottom:12px}
       .tools label{font-size:.78rem}.tools label[for="filter"]{grid-column:1;grid-row:1}.tools label[for="order"]{grid-column:2;grid-row:1}
       #filter{grid-column:1;grid-row:2}#order{grid-column:2;grid-row:2}
+      .tools label[for="unit"]{grid-column:1/-1;grid-row:3}#unit{grid-column:1/-1;grid-row:4}
       select{width:100%;min-width:0;height:46px;padding:8px;font-size:16px}
       .stat{grid-column:1/-1;margin:4px 0 0;font-size:.78rem}
       .progress{margin-bottom:12px}
@@ -71,6 +72,8 @@
         <select id="filter"><option value="all">Tất cả từ</option><option value="review">Từ cần ôn</option><option value="new">Chưa đánh dấu đã nhớ</option></select>
         <label for="order">Thứ tự</label>
         <select id="order"><option value="shuffle">Ngẫu nhiên</option><option value="original">Theo danh sách</option></select>
+        <label for="unit">Unit</label>
+        <select id="unit"><option value="all">Tất cả unit</option></select>
         <span class="stat" id="stats">Đang tải dữ liệu…</span>
       </div>
       <div class="progress" aria-hidden="true"><span id="progress"></span></div>
@@ -99,15 +102,26 @@
     try{const saved=JSON.parse(localStorage.getItem(STORE)||'{}');state.review=new Set(saved.review||[]);state.known=new Set(saved.known||[])}catch{}
     const save=()=>{try{localStorage.setItem(STORE,JSON.stringify({review:[...state.review],known:[...state.known]}))}catch{}};
     const shuffle=a=>{for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+    const unitKey=x=>x.unit==null||String(x.unit).trim()===''?'unassigned':'unit:'+String(x.unit).trim();
+    const unitEntries=()=>state.all.filter(x=>$('unit').value==='all'||unitKey(x)===$('unit').value);
+    function updateUnits(){
+      const selected=$('unit').value;
+      const units=[...new Set(state.all.map(unitKey))].filter(x=>x!=='unassigned').sort((a,b)=>a.localeCompare(b,'vi',{numeric:true}));
+      $('unit').replaceChildren(new Option('Tất cả unit','all'));
+      for(const key of units)$('unit').add(new Option('Unit '+key.slice(5),key));
+      if(state.all.some(x=>unitKey(x)==='unassigned'))$('unit').add(new Option('Chưa gán unit','unassigned'));
+      $('unit').value=[...$('unit').options].some(x=>x.value===selected)?selected:'all';
+    }
     function rebuild(){
       const filter=$('filter').value;
-      state.deck=state.all.filter(x=>filter==='all'||(filter==='review'?state.review.has(x.hanzi):!state.known.has(x.hanzi)));
+      state.deck=unitEntries().filter(x=>filter==='all'||(filter==='review'?state.review.has(x.hanzi):!state.known.has(x.hanzi)));
       if($('order').value==='shuffle')shuffle(state.deck);
       state.index=0;state.shown=false;render();
     }
     function render(){
       const x=state.deck[state.index],n=state.deck.length;
-      $('stats').textContent=`${state.all.length} từ · ${state.review.size} cần ôn · ${state.known.size} đã nhớ`;
+      const scoped=unitEntries();
+      $('stats').textContent=`${scoped.length} từ · ${scoped.filter(x=>state.review.has(x.hanzi)).length} cần ôn · ${scoped.filter(x=>state.known.has(x.hanzi)).length} đã nhớ`;
       $('progress').style.width=n?`${(state.index+1)/n*100}%`:'0%';
       $('counter').textContent=n?`${state.index+1} / ${n}`:'';
       $('card').classList.toggle('empty',!x);$('actions').classList.toggle('hidden',!x);
@@ -115,7 +129,7 @@
       $('pinyin').textContent=x?.pinyin||'';$('meaning').textContent=x?.meaning_vi||'';
       $('answer').classList.toggle('hidden',!x||!state.shown);
       $('card').setAttribute('aria-expanded',String(!!x&&state.shown));
-      $('hint').textContent=x?(state.shown?'Chạm để ẩn · Vuốt sang trái để học từ tiếp theo':'Chạm thẻ để xem đáp án · Vuốt để chuyển từ'):(state.all.length?'Chọn “Tất cả từ” hoặc đánh dấu thêm từ cần ôn.':'Bấm “Cập nhật” để thử tải lại.');
+      $('hint').textContent=x?(state.shown?'Chạm để ẩn · Vuốt sang trái để học từ tiếp theo':'Chạm thẻ để xem đáp án · Vuốt để chuyển từ'):(state.all.length?'Chọn unit khác, “Tất cả unit” hoặc đổi bộ lọc học.':'Bấm “Cập nhật” để thử tải lại.');
       $('reveal').textContent=state.shown?'Ẩn đáp án':'Hiện đáp án';
       $('mark').textContent=x&&state.review.has(x.hanzi)?'★ Đang cần ôn':'☆ Cần ôn';
       $('mark').setAttribute('aria-pressed',String(!!x&&state.review.has(x.hanzi)));
@@ -138,7 +152,7 @@
           seen.add(x.hanzi);return true;
         });
         if(!entries.length)throw new Error('Không có mục từ hợp lệ');
-        state.all=entries;rebuild();
+        state.all=entries;updateUnits();rebuild();
         $('source').textContent=`Đã cập nhật lúc ${new Date().toLocaleTimeString('vi-VN')} · Nguồn: JSON trên GitHub`;
       }catch(err){
         $('message').textContent=`Không tải được dữ liệu từ GitHub (${err.message}). Hãy kiểm tra kết nối mạng và bấm “Cập nhật”.`;
@@ -147,6 +161,7 @@
     }
     $('refresh').addEventListener('click',load);
     $('filter').addEventListener('change',rebuild);$('order').addEventListener('change',rebuild);
+    $('unit').addEventListener('change',rebuild);
     $('reveal').addEventListener('click',()=>{state.shown=!state.shown;render()});
     let touchStart=null,ignoreClick=false;
     $('card').addEventListener('touchstart',e=>{const t=e.changedTouches[0];touchStart={x:t.clientX,y:t.clientY}},{passive:true});
