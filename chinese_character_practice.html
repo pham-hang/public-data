@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f0e8">
+  <title>Nhận mặt chữ Hán · Chinese Study</title>
+  <style>
+    :root{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;color:#202b2b;background:#f4f0e8}
+    *{box-sizing:border-box}body{margin:0}button,select{font:inherit}button{cursor:pointer}
+    .wrap{max-width:900px;margin:auto;padding:24px 18px 54px}
+    header{display:flex;justify-content:space-between;gap:16px;align-items:center;margin-bottom:25px}
+    .eyebrow{color:#a15d43;font-size:.8rem;font-weight:800;letter-spacing:.13em;text-transform:uppercase}
+    h1{font-size:clamp(1.7rem,5vw,2.6rem);margin:5px 0 4px;letter-spacing:-.04em}
+    .muted{color:#61706e;font-size:.93rem}p{margin:0}
+    .refresh,.light{border:1px solid #d0d9d5;background:#fff;color:#29453e;border-radius:12px;padding:11px 14px;font-weight:700}
+    .refresh:hover,.light:hover{background:#e7f0e9}
+    .panel{background:#fff;border:1px solid #e0e3db;border-radius:22px;box-shadow:0 12px 35px #344a4010;padding:20px}
+    .tools{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-bottom:18px}
+    .tools label{font-size:.85rem;color:#52635e;font-weight:700}
+    select{border:1px solid #d0d9d5;border-radius:10px;background:white;padding:9px 30px 9px 10px;color:#263d37}
+    .stat{margin-left:auto;color:#52635e;font-size:.88rem}
+    .progress{height:7px;background:#e8ede8;border-radius:9px;overflow:hidden;margin-bottom:18px}
+    .progress span{display:block;height:100%;width:0;background:#ce7959;transition:width .2s}
+    .card{min-height:340px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;background:#fbfaf7;border:1px solid #eee9dd;border-radius:18px;padding:24px;position:relative}
+    .card-label{position:absolute;top:20px;left:22px;font-size:.82rem;font-weight:700;color:#84918c}
+    .hanzi{font-family:"Noto Sans CJK SC","PingFang SC","Microsoft YaHei",sans-serif;font-size:clamp(4.2rem,15vw,8.5rem);line-height:1.22;font-weight:500;overflow-wrap:anywhere}
+    .answer{border-top:1px solid #e6e5dc;margin-top:18px;padding-top:19px;width:min(100%,460px)}
+    .pinyin{font-size:1.35rem;color:#af6146;font-weight:750}.meaning{font-size:1.12rem;margin-top:8px;line-height:1.55}
+    .hint{font-size:.86rem;color:#80908a;margin-top:12px}.hidden{display:none!important}
+    .actions{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:18px}
+    .primary{border:0;background:#265c4f;color:#fff;border-radius:12px;padding:12px 20px;font-weight:750;min-width:150px}
+    .primary:hover{background:#1c493e}.review{border:1px solid #dcad97;background:#fff7f1;color:#9b4c31;border-radius:12px;padding:12px 16px;font-weight:700}
+    .review.active{background:#a44e35;color:#fff}.footer{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:17px}
+    .small{font-size:.82rem;color:#788580}.error{background:#fff0ec;color:#953e2c;border:1px solid #ecc1b5;padding:14px;border-radius:12px;margin-bottom:16px}
+    .empty{text-align:center;padding:50px 12px;color:#52635e}.empty strong{display:block;color:#263d37;margin-bottom:8px}
+    button:focus-visible,select:focus-visible{outline:3px solid #dc9e74;outline-offset:3px}
+    @media(max-width:600px){header{align-items:flex-start}.refresh{white-space:nowrap}.stat{margin-left:0;width:100%}.card{min-height:320px}.footer{flex-direction:column;text-align:center}}
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header>
+      <div><div class="eyebrow">Chinese study</div><h1>Nhận mặt chữ Hán</h1><p class="muted">Nhìn chữ, tự nhớ cách đọc và nghĩa, rồi lật đáp án.</p></div>
+      <button class="refresh" id="refresh" type="button">↻ Cập nhật</button>
+    </header>
+    <div id="message" class="error hidden" role="alert"></div>
+    <section class="panel" aria-label="Thẻ học từ vựng">
+      <div class="tools">
+        <label for="filter">Học</label>
+        <select id="filter"><option value="all">Tất cả từ</option><option value="review">Từ cần ôn</option><option value="new">Chưa đánh dấu đã nhớ</option></select>
+        <label for="order">Thứ tự</label>
+        <select id="order"><option value="shuffle">Ngẫu nhiên</option><option value="original">Theo danh sách</option></select>
+        <span class="stat" id="stats">Đang tải dữ liệu…</span>
+      </div>
+      <div class="progress" aria-hidden="true"><span id="progress"></span></div>
+      <div id="card" class="card" aria-live="polite">
+        <span class="card-label" id="counter"></span>
+        <div class="hanzi" id="hanzi">汉字</div>
+        <div id="answer" class="answer hidden"><div class="pinyin" id="pinyin"></div><div class="meaning" id="meaning"></div></div>
+        <p class="hint" id="hint">Bấm “Hiện đáp án” khi bạn đã đoán xong.</p>
+      </div>
+      <div class="actions" id="actions">
+        <button class="light" id="prev" type="button">← Trước</button>
+        <button class="primary" id="reveal" type="button">Hiện đáp án</button>
+        <button class="review" id="mark" type="button" aria-pressed="false">☆ Cần ôn</button>
+        <button class="light" id="known" type="button" aria-pressed="false">✓ Đã nhớ</button>
+        <button class="light" id="next" type="button">Tiếp →</button>
+      </div>
+      <div class="footer"><span class="small" id="source">Nguồn: JSON trên GitHub</span><span class="small">Phím tắt: Space lật thẻ · ← → chuyển thẻ · R đánh dấu</span></div>
+    </section>
+  </main>
+  <script>
+    'use strict';
+    const DATA_URL='https://raw.githubusercontent.com/pham-hang/public-data/refs/heads/main/chinese_vocabulary.json';
+    const STORE='chinese-study-recognition-v1';
+    const $=id=>document.getElementById(id);
+    const state={all:[],deck:[],index:0,shown:false,review:new Set(),known:new Set()};
+    try{const saved=JSON.parse(localStorage.getItem(STORE)||'{}');state.review=new Set(saved.review||[]);state.known=new Set(saved.known||[])}catch{}
+    const save=()=>{try{localStorage.setItem(STORE,JSON.stringify({review:[...state.review],known:[...state.known]}))}catch{}};
+    const shuffle=a=>{for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+    function rebuild(){
+      const filter=$('filter').value;
+      state.deck=state.all.filter(x=>filter==='all'||(filter==='review'?state.review.has(x.hanzi):!state.known.has(x.hanzi)));
+      if($('order').value==='shuffle')shuffle(state.deck);
+      state.index=0;state.shown=false;render();
+    }
+    function render(){
+      const x=state.deck[state.index],n=state.deck.length;
+      $('stats').textContent=`${state.all.length} từ · ${state.review.size} cần ôn · ${state.known.size} đã nhớ`;
+      $('progress').style.width=n?`${(state.index+1)/n*100}%`:'0%';
+      $('counter').textContent=n?`${state.index+1} / ${n}`:'';
+      $('card').classList.toggle('empty',!x);$('actions').classList.toggle('hidden',!x);
+      $('hanzi').textContent=x?x.hanzi:(state.all.length?'Không có từ trong nhóm này':'Chưa tải được từ vựng');
+      $('pinyin').textContent=x?.pinyin||'';$('meaning').textContent=x?.meaning_vi||'';
+      $('answer').classList.toggle('hidden',!x||!state.shown);
+      $('hint').textContent=x?(state.shown?'Bạn đã nhớ từ này? Bấm “Tiếp” để sang thẻ mới.':'Bấm “Hiện đáp án” khi bạn đã đoán xong.'):(state.all.length?'Chọn “Tất cả từ” hoặc đánh dấu thêm từ cần ôn.':'Bấm “Cập nhật” để thử tải lại.');
+      $('reveal').textContent=state.shown?'Ẩn đáp án':'Hiện đáp án';
+      $('mark').textContent=x&&state.review.has(x.hanzi)?'★ Đang cần ôn':'☆ Cần ôn';
+      $('mark').setAttribute('aria-pressed',String(!!x&&state.review.has(x.hanzi)));
+      $('mark').classList.toggle('active',!!x&&state.review.has(x.hanzi));
+      $('known').textContent=x&&state.known.has(x.hanzi)?'✓ Đã nhớ':'○ Đánh dấu đã nhớ';
+      $('known').setAttribute('aria-pressed',String(!!x&&state.known.has(x.hanzi)));
+      $('prev').disabled=!x||state.index===0;
+    }
+    function move(delta){if(!state.deck.length)return;state.index=(state.index+delta+state.deck.length)%state.deck.length;state.shown=false;render()}
+    async function load(){
+      $('refresh').disabled=true;$('refresh').textContent='Đang tải…';$('message').classList.add('hidden');
+      try{
+        const res=await fetch(DATA_URL+'?t='+Date.now(),{cache:'no-store'});
+        if(!res.ok)throw new Error(`HTTP ${res.status}`);
+        const data=await res.json();
+        if(!Array.isArray(data.entries))throw new Error('JSON không có mảng entries');
+        const seen=new Set();
+        const entries=data.entries.filter(x=>{
+          if(!x||typeof x.hanzi!=='string'||typeof x.pinyin!=='string'||typeof x.meaning_vi!=='string'||!x.hanzi.trim()||seen.has(x.hanzi))return false;
+          seen.add(x.hanzi);return true;
+        });
+        if(!entries.length)throw new Error('Không có mục từ hợp lệ');
+        state.all=entries;rebuild();
+        $('source').textContent=`Đã cập nhật lúc ${new Date().toLocaleTimeString('vi-VN')} · Nguồn: JSON trên GitHub`;
+      }catch(err){
+        $('message').textContent=`Không tải được dữ liệu từ GitHub (${err.message}). Hãy kiểm tra kết nối mạng và bấm “Cập nhật”.`;
+        $('message').classList.remove('hidden');render();
+      }finally{$('refresh').disabled=false;$('refresh').textContent='↻ Cập nhật'}
+    }
+    $('refresh').addEventListener('click',load);
+    $('filter').addEventListener('change',rebuild);$('order').addEventListener('change',rebuild);
+    $('reveal').addEventListener('click',()=>{state.shown=!state.shown;render()});
+    $('prev').addEventListener('click',()=>move(-1));$('next').addEventListener('click',()=>move(1));
+    $('mark').addEventListener('click',()=>{
+      const x=state.deck[state.index];if(!x)return;
+      if(state.review.has(x.hanzi))state.review.delete(x.hanzi);
+      else{state.review.add(x.hanzi);state.known.delete(x.hanzi)}
+      save();
+      if($('filter').value!=='all'){
+        const current=x.hanzi,remaining=state.deck.filter(e=>e.hanzi!==current);
+        if($('filter').value==='review'&&!state.review.has(current)){
+          state.deck=remaining;state.index=Math.min(state.index,Math.max(0,remaining.length-1));state.shown=false;
+        }
+      }
+      render();
+    });
+    $('known').addEventListener('click',()=>{
+      const x=state.deck[state.index];if(!x)return;
+      if(state.known.has(x.hanzi))state.known.delete(x.hanzi);
+      else{state.known.add(x.hanzi);state.review.delete(x.hanzi)}
+      save();
+      if($('filter').value==='new'&&state.known.has(x.hanzi)||$('filter').value==='review'&&!state.review.has(x.hanzi)){
+        state.deck.splice(state.index,1);state.index=Math.min(state.index,Math.max(0,state.deck.length-1));state.shown=false;
+      }
+      render();
+    });
+    document.addEventListener('keydown',e=>{
+      if(e.target.closest('button,select,input,textarea'))return;
+      if(e.code==='Space'){e.preventDefault();if(state.deck.length){state.shown=!state.shown;render()}}
+      else if(e.key==='ArrowRight')move(1);else if(e.key==='ArrowLeft')move(-1);
+      else if(e.key.toLowerCase()==='r')$('mark').click();
+    });
+    load();
+  </script>
+</body>
+</html>
