@@ -7,848 +7,1017 @@
   "fields": [
     "hanzi",
     "pinyin",
-    "meaning_vi"
+    "meaning_vi",
+    "unit"
   ],
   "entries": [
     {
       "hanzi": "你好",
       "pinyin": "nǐ hǎo",
-      "meaning_vi": "chào anh/chị/bạn..."
+      "meaning_vi": "chào anh/chị/bạn...",
+      "unit": null
     },
     {
       "hanzi": "你",
       "pinyin": "nǐ",
-      "meaning_vi": "anh, chị, bạn... (ngôi thứ hai số ít)"
+      "meaning_vi": "anh, chị, bạn... (ngôi thứ hai số ít)",
+      "unit": null
     },
     {
       "hanzi": "好",
       "pinyin": "hǎo",
-      "meaning_vi": "khỏe, tốt"
+      "meaning_vi": "khỏe, tốt",
+      "unit": null
     },
     {
       "hanzi": "您",
       "pinyin": "nín",
-      "meaning_vi": "ngài, ông, bà... (ngôi thứ hai số ít, xưng hô thể hiện sự kính trọng)"
+      "meaning_vi": "ngài, ông, bà... (ngôi thứ hai số ít, xưng hô thể hiện sự kính trọng)",
+      "unit": null
     },
     {
       "hanzi": "你们",
       "pinyin": "nǐmen",
-      "meaning_vi": "các anh, các chị, các bạn... (ngôi thứ hai số nhiều)"
+      "meaning_vi": "các anh, các chị, các bạn... (ngôi thứ hai số nhiều)",
+      "unit": null
     },
     {
       "hanzi": "老师",
       "pinyin": "lǎoshī",
-      "meaning_vi": "thầy/cô giáo, giáo viên"
+      "meaning_vi": "thầy/cô giáo, giáo viên",
+      "unit": null
     },
     {
       "hanzi": "谢谢",
       "pinyin": "xièxie",
-      "meaning_vi": "cảm ơn"
+      "meaning_vi": "cảm ơn",
+      "unit": null
     },
     {
       "hanzi": "不客气",
       "pinyin": "bú kèqi",
-      "meaning_vi": "đừng khách sáo"
+      "meaning_vi": "đừng khách sáo",
+      "unit": null
     },
     {
       "hanzi": "不",
       "pinyin": "bù",
-      "meaning_vi": "không"
+      "meaning_vi": "không",
+      "unit": null
     },
     {
       "hanzi": "客气",
       "pinyin": "kèqi",
-      "meaning_vi": "khách sáo"
+      "meaning_vi": "khách sáo",
+      "unit": null
     },
     {
       "hanzi": "对不起",
       "pinyin": "duìbuqǐ",
-      "meaning_vi": "xin lỗi"
+      "meaning_vi": "xin lỗi",
+      "unit": null
     },
     {
       "hanzi": "没关系",
       "pinyin": "méi guānxi",
-      "meaning_vi": "không sao, không việc gì"
+      "meaning_vi": "không sao, không việc gì",
+      "unit": null
     },
     {
       "hanzi": "再见",
       "pinyin": "zàijiàn",
-      "meaning_vi": "tạm biệt"
+      "meaning_vi": "tạm biệt",
+      "unit": null
     },
     {
       "hanzi": "请",
       "pinyin": "qǐng",
-      "meaning_vi": "mời, xin mời"
+      "meaning_vi": "mời, xin mời",
+      "unit": null
     },
     {
       "hanzi": "进",
       "pinyin": "jìn",
-      "meaning_vi": "vào"
+      "meaning_vi": "vào",
+      "unit": null
     },
     {
       "hanzi": "坐",
       "pinyin": "zuò",
-      "meaning_vi": "ngồi"
+      "meaning_vi": "ngồi",
+      "unit": null
     },
     {
       "hanzi": "听",
       "pinyin": "tīng",
-      "meaning_vi": "nghe"
+      "meaning_vi": "nghe",
+      "unit": null
     },
     {
       "hanzi": "说",
       "pinyin": "shuō",
-      "meaning_vi": "nói"
+      "meaning_vi": "nói",
+      "unit": null
     },
     {
       "hanzi": "读",
       "pinyin": "dú",
-      "meaning_vi": "đọc"
+      "meaning_vi": "đọc",
+      "unit": null
     },
     {
       "hanzi": "写",
       "pinyin": "xiě",
-      "meaning_vi": "viết"
+      "meaning_vi": "viết",
+      "unit": null
     },
     {
       "hanzi": "妹妹",
       "pinyin": "mèimei",
-      "meaning_vi": "em gái"
+      "meaning_vi": "em gái",
+      "unit": null
     },
     {
       "hanzi": "忙",
       "pinyin": "máng",
-      "meaning_vi": "bận"
+      "meaning_vi": "bận",
+      "unit": null
     },
     {
       "hanzi": "累",
       "pinyin": "lèi",
-      "meaning_vi": "mệt"
+      "meaning_vi": "mệt",
+      "unit": null
     },
     {
       "hanzi": "饿",
       "pinyin": "è",
-      "meaning_vi": "đói"
+      "meaning_vi": "đói",
+      "unit": null
     },
     {
       "hanzi": "渴",
       "pinyin": "kě",
-      "meaning_vi": "khát"
+      "meaning_vi": "khát",
+      "unit": null
     },
     {
       "hanzi": "吗",
       "pinyin": "ma",
-      "meaning_vi": "không (trợ từ được dùng ở cuối câu hỏi)"
+      "meaning_vi": "không (trợ từ được dùng ở cuối câu hỏi)",
+      "unit": null
     },
     {
       "hanzi": "我",
       "pinyin": "wǒ",
-      "meaning_vi": "tôi, tớ, mình... (ngôi thứ nhất số ít)"
+      "meaning_vi": "tôi, tớ, mình... (ngôi thứ nhất số ít)",
+      "unit": null
     },
     {
       "hanzi": "很",
       "pinyin": "hěn",
-      "meaning_vi": "rất"
+      "meaning_vi": "rất",
+      "unit": null
     },
     {
       "hanzi": "呢",
       "pinyin": "ne",
-      "meaning_vi": "(trợ từ ngữ khí)"
+      "meaning_vi": "(trợ từ ngữ khí)",
+      "unit": null
     },
     {
       "hanzi": "也",
       "pinyin": "yě",
-      "meaning_vi": "cũng"
+      "meaning_vi": "cũng",
+      "unit": null
     },
     {
       "hanzi": "爸爸",
       "pinyin": "bàba",
-      "meaning_vi": "cha, bố"
+      "meaning_vi": "cha, bố",
+      "unit": null
     },
     {
       "hanzi": "妈妈",
       "pinyin": "māma",
-      "meaning_vi": "mẹ"
+      "meaning_vi": "mẹ",
+      "unit": null
     },
     {
       "hanzi": "都",
       "pinyin": "dōu",
-      "meaning_vi": "đều"
+      "meaning_vi": "đều",
+      "unit": null
     },
     {
       "hanzi": "他们",
       "pinyin": "tāmen",
-      "meaning_vi": "họ, chúng nó... (ngôi thứ ba số nhiều)"
+      "meaning_vi": "họ, chúng nó... (ngôi thứ ba số nhiều)",
+      "unit": null
     },
     {
       "hanzi": "哥哥",
       "pinyin": "gēge",
-      "meaning_vi": "anh trai"
+      "meaning_vi": "anh trai",
+      "unit": null
     },
     {
       "hanzi": "他",
       "pinyin": "tā",
-      "meaning_vi": "ông ấy, anh ấy... (ngôi thứ ba số ít)"
+      "meaning_vi": "ông ấy, anh ấy... (ngôi thứ ba số ít)",
+      "unit": null
     },
     {
       "hanzi": "姐姐",
       "pinyin": "jiějie",
-      "meaning_vi": "chị gái"
+      "meaning_vi": "chị gái",
+      "unit": null
     },
     {
       "hanzi": "她",
       "pinyin": "tā",
-      "meaning_vi": "bà ấy, cô ấy... (ngôi thứ ba số ít)"
+      "meaning_vi": "bà ấy, cô ấy... (ngôi thứ ba số ít)",
+      "unit": null
     },
     {
       "hanzi": "爱人",
       "pinyin": "àiren",
-      "meaning_vi": "vợ/chồng"
+      "meaning_vi": "vợ/chồng",
+      "unit": null
     },
     {
       "hanzi": "弟弟",
       "pinyin": "dìdi",
-      "meaning_vi": "em trai"
+      "meaning_vi": "em trai",
+      "unit": null
     },
     {
       "hanzi": "吃",
       "pinyin": "chī",
-      "meaning_vi": "ăn"
+      "meaning_vi": "ăn",
+      "unit": null
     },
     {
       "hanzi": "什么",
       "pinyin": "shénme",
-      "meaning_vi": "gì, cái gì"
+      "meaning_vi": "gì, cái gì",
+      "unit": null
     },
     {
       "hanzi": "饺子",
       "pinyin": "jiǎozi",
-      "meaning_vi": "bánh chẻo, sủi cảo"
+      "meaning_vi": "bánh chẻo, sủi cảo",
+      "unit": null
     },
     {
       "hanzi": "米饭",
       "pinyin": "mǐfàn",
-      "meaning_vi": "cơm"
+      "meaning_vi": "cơm",
+      "unit": null
     },
     {
       "hanzi": "面条",
       "pinyin": "miàntiáo",
-      "meaning_vi": "mì sợi"
+      "meaning_vi": "mì sợi",
+      "unit": null
     },
     {
       "hanzi": "面包",
       "pinyin": "miànbāo",
-      "meaning_vi": "bánh mì"
+      "meaning_vi": "bánh mì",
+      "unit": null
     },
     {
       "hanzi": "包子",
       "pinyin": "bāozi",
-      "meaning_vi": "bánh bao"
+      "meaning_vi": "bánh bao",
+      "unit": null
     },
     {
       "hanzi": "喝",
       "pinyin": "hē",
-      "meaning_vi": "uống"
+      "meaning_vi": "uống",
+      "unit": null
     },
     {
       "hanzi": "啤酒",
       "pinyin": "píjiǔ",
-      "meaning_vi": "bia"
+      "meaning_vi": "bia",
+      "unit": null
     },
     {
       "hanzi": "茶",
       "pinyin": "chá",
-      "meaning_vi": "trà"
+      "meaning_vi": "trà",
+      "unit": null
     },
     {
       "hanzi": "咖啡",
       "pinyin": "kāfēi",
-      "meaning_vi": "cà phê"
+      "meaning_vi": "cà phê",
+      "unit": null
     },
     {
       "hanzi": "矿泉水",
       "pinyin": "kuàngquánshuǐ",
-      "meaning_vi": "nước suối, nước khoáng"
+      "meaning_vi": "nước suối, nước khoáng",
+      "unit": null
     },
     {
       "hanzi": "牛奶",
       "pinyin": "niúnǎi",
-      "meaning_vi": "sữa bò"
+      "meaning_vi": "sữa bò",
+      "unit": null
     },
     {
       "hanzi": "买",
       "pinyin": "mǎi",
-      "meaning_vi": "mua"
+      "meaning_vi": "mua",
+      "unit": null
     },
     {
       "hanzi": "词典",
       "pinyin": "cídiǎn",
-      "meaning_vi": "từ điển"
+      "meaning_vi": "từ điển",
+      "unit": null
     },
     {
       "hanzi": "本子",
       "pinyin": "běnzi",
-      "meaning_vi": "vở, tập"
+      "meaning_vi": "vở, tập",
+      "unit": null
     },
     {
       "hanzi": "书",
       "pinyin": "shū",
-      "meaning_vi": "sách"
+      "meaning_vi": "sách",
+      "unit": null
     },
     {
       "hanzi": "笔",
       "pinyin": "bǐ",
-      "meaning_vi": "bút"
+      "meaning_vi": "bút",
+      "unit": null
     },
     {
       "hanzi": "书包",
       "pinyin": "shūbāo",
-      "meaning_vi": "cặp sách"
+      "meaning_vi": "cặp sách",
+      "unit": null
     },
     {
       "hanzi": "可口可乐",
       "pinyin": "Kěkǒu-kělè",
-      "meaning_vi": "Coca-Cola"
+      "meaning_vi": "Coca-Cola",
+      "unit": null
     },
     {
       "hanzi": "要",
       "pinyin": "yào",
-      "meaning_vi": "muốn, cần, phải; muốn có"
+      "meaning_vi": "muốn, cần, phải; muốn có",
+      "unit": null
     },
     {
       "hanzi": "换",
       "pinyin": "huàn",
-      "meaning_vi": "đổi"
+      "meaning_vi": "đổi",
+      "unit": null
     },
     {
       "hanzi": "钱",
       "pinyin": "qián",
-      "meaning_vi": "tiền"
+      "meaning_vi": "tiền",
+      "unit": null
     },
     {
       "hanzi": "多少",
       "pinyin": "duōshao",
-      "meaning_vi": "bao nhiêu"
+      "meaning_vi": "bao nhiêu",
+      "unit": null
     },
     {
       "hanzi": "一",
       "pinyin": "yī",
-      "meaning_vi": "một"
+      "meaning_vi": "một",
+      "unit": null
     },
     {
       "hanzi": "百",
       "pinyin": "bǎi",
-      "meaning_vi": "trăm"
+      "meaning_vi": "trăm",
+      "unit": null
     },
     {
       "hanzi": "美元",
       "pinyin": "měiyuán",
-      "meaning_vi": "đôla Mỹ"
+      "meaning_vi": "đôla Mỹ",
+      "unit": null
     },
     {
       "hanzi": "二",
       "pinyin": "èr",
-      "meaning_vi": "hai"
+      "meaning_vi": "hai",
+      "unit": null
     },
     {
       "hanzi": "三",
       "pinyin": "sān",
-      "meaning_vi": "ba"
+      "meaning_vi": "ba",
+      "unit": null
     },
     {
       "hanzi": "四",
       "pinyin": "sì",
-      "meaning_vi": "bốn"
+      "meaning_vi": "bốn",
+      "unit": null
     },
     {
       "hanzi": "五",
       "pinyin": "wǔ",
-      "meaning_vi": "năm"
+      "meaning_vi": "năm",
+      "unit": null
     },
     {
       "hanzi": "十",
       "pinyin": "shí",
-      "meaning_vi": "mười"
+      "meaning_vi": "mười",
+      "unit": null
     },
     {
       "hanzi": "两",
       "pinyin": "liǎng",
-      "meaning_vi": "hai"
+      "meaning_vi": "hai",
+      "unit": null
     },
     {
       "hanzi": "杯",
       "pinyin": "bēi",
-      "meaning_vi": "ly, tách"
+      "meaning_vi": "ly, tách",
+      "unit": null
     },
     {
       "hanzi": "块（元）",
       "pinyin": "kuài (yuán)",
-      "meaning_vi": "đồng (đơn vị tiền tệ cơ bản của Trung Quốc)"
+      "meaning_vi": "đồng (đơn vị tiền tệ cơ bản của Trung Quốc)",
+      "unit": null
     },
     {
       "hanzi": "个",
       "pinyin": "gè",
-      "meaning_vi": "cái, con... (lượng từ được dùng phổ biến nhất)"
+      "meaning_vi": "cái, con... (lượng từ được dùng phổ biến nhất)",
+      "unit": null
     },
     {
       "hanzi": "六",
       "pinyin": "liù",
-      "meaning_vi": "sáu"
+      "meaning_vi": "sáu",
+      "unit": null
     },
     {
       "hanzi": "毛（角）",
       "pinyin": "máo (jiǎo)",
-      "meaning_vi": "hào (bằng 1/10 đồng)"
+      "meaning_vi": "hào (bằng 1/10 đồng)",
+      "unit": null
     },
     {
       "hanzi": "分",
       "pinyin": "fēn",
-      "meaning_vi": "xu (bằng 1/10 hào)"
+      "meaning_vi": "xu (bằng 1/10 hào)",
+      "unit": null
     },
     {
       "hanzi": "瓶",
       "pinyin": "píng",
-      "meaning_vi": "chai, lọ, bình"
+      "meaning_vi": "chai, lọ, bình",
+      "unit": null
     },
     {
       "hanzi": "七",
       "pinyin": "qī",
-      "meaning_vi": "bảy"
+      "meaning_vi": "bảy",
+      "unit": null
     },
     {
       "hanzi": "八",
       "pinyin": "bā",
-      "meaning_vi": "tám"
+      "meaning_vi": "tám",
+      "unit": null
     },
     {
       "hanzi": "本",
       "pinyin": "běn",
-      "meaning_vi": "quyển, cuốn (lượng từ dùng cho sách vở...)"
+      "meaning_vi": "quyển, cuốn (lượng từ dùng cho sách vở...)",
+      "unit": null
     },
     {
       "hanzi": "九",
       "pinyin": "jiǔ",
-      "meaning_vi": "chín"
+      "meaning_vi": "chín",
+      "unit": null
     },
     {
       "hanzi": "请问",
       "pinyin": "qǐngwèn",
-      "meaning_vi": "xin hỏi"
+      "meaning_vi": "xin hỏi",
+      "unit": null
     },
     {
       "hanzi": "图书馆",
       "pinyin": "túshūguǎn",
-      "meaning_vi": "thư viện"
+      "meaning_vi": "thư viện",
+      "unit": null
     },
     {
       "hanzi": "在",
       "pinyin": "zài",
-      "meaning_vi": "ở, tồn tại; ở, vào"
+      "meaning_vi": "ở, tồn tại; ở, vào",
+      "unit": null
     },
     {
       "hanzi": "哪儿",
       "pinyin": "nǎr",
-      "meaning_vi": "đâu, chỗ nào"
+      "meaning_vi": "đâu, chỗ nào",
+      "unit": null
     },
     {
       "hanzi": "就",
       "pinyin": "jiù",
-      "meaning_vi": "chính là, ngay"
+      "meaning_vi": "chính là, ngay",
+      "unit": null
     },
     {
       "hanzi": "那儿",
       "pinyin": "nàr",
-      "meaning_vi": "chỗ kia, nơi ấy"
+      "meaning_vi": "chỗ kia, nơi ấy",
+      "unit": null
     },
     {
       "hanzi": "食堂",
       "pinyin": "shítáng",
-      "meaning_vi": "nhà ăn"
+      "meaning_vi": "nhà ăn",
+      "unit": null
     },
     {
       "hanzi": "留学生",
       "pinyin": "liúxuéshēng",
-      "meaning_vi": "học sinh/sinh viên du học, lưu học sinh"
+      "meaning_vi": "học sinh/sinh viên du học, lưu học sinh",
+      "unit": null
     },
     {
       "hanzi": "宿舍",
       "pinyin": "sùshè",
-      "meaning_vi": "ký túc xá"
+      "meaning_vi": "ký túc xá",
+      "unit": null
     },
     {
       "hanzi": "办公室",
       "pinyin": "bàngōngshì",
-      "meaning_vi": "văn phòng, phòng làm việc"
+      "meaning_vi": "văn phòng, phòng làm việc",
+      "unit": null
     },
     {
       "hanzi": "号",
       "pinyin": "hào",
-      "meaning_vi": "kích cỡ; số"
+      "meaning_vi": "kích cỡ; số",
+      "unit": null
     },
     {
       "hanzi": "楼",
       "pinyin": "lóu",
-      "meaning_vi": "tòa nhà"
+      "meaning_vi": "tòa nhà",
+      "unit": null
     },
     {
       "hanzi": "邮局",
       "pinyin": "yóujú",
-      "meaning_vi": "bưu điện"
+      "meaning_vi": "bưu điện",
+      "unit": null
     },
     {
       "hanzi": "知道",
       "pinyin": "zhīdào",
-      "meaning_vi": "biết"
+      "meaning_vi": "biết",
+      "unit": null
     },
     {
       "hanzi": "银行",
       "pinyin": "yínháng",
-      "meaning_vi": "ngân hàng"
+      "meaning_vi": "ngân hàng",
+      "unit": null
     },
     {
       "hanzi": "天安门",
       "pinyin": "Tiān'ānmén",
-      "meaning_vi": "Thiên An Môn"
+      "meaning_vi": "Thiên An Môn",
+      "unit": null
     },
     {
       "hanzi": "故宫",
       "pinyin": "Gùgōng",
-      "meaning_vi": "Cố Cung"
+      "meaning_vi": "Cố Cung",
+      "unit": null
     },
     {
       "hanzi": "颐和园",
       "pinyin": "Yíhé Yuán",
-      "meaning_vi": "Di Hòa Viên"
+      "meaning_vi": "Di Hòa Viên",
+      "unit": null
     },
     {
       "hanzi": "长城",
       "pinyin": "Chángchéng",
-      "meaning_vi": "(Vạn Lý) Trường Thành"
+      "meaning_vi": "(Vạn Lý) Trường Thành",
+      "unit": null
     },
     {
       "hanzi": "医院",
       "pinyin": "yīyuàn",
-      "meaning_vi": "bệnh viện"
+      "meaning_vi": "bệnh viện",
+      "unit": null
     },
     {
       "hanzi": "商店",
       "pinyin": "shāngdiàn",
-      "meaning_vi": "cửa hàng"
+      "meaning_vi": "cửa hàng",
+      "unit": null
     },
     {
       "hanzi": "书店",
       "pinyin": "shūdiàn",
-      "meaning_vi": "hiệu sách"
+      "meaning_vi": "hiệu sách",
+      "unit": null
     },
     {
       "hanzi": "去",
       "pinyin": "qù",
-      "meaning_vi": "đi"
+      "meaning_vi": "đi",
+      "unit": null
     },
     {
       "hanzi": "千",
       "pinyin": "qiān",
-      "meaning_vi": "nghìn"
+      "meaning_vi": "nghìn",
+      "unit": null
     },
     {
       "hanzi": "万",
       "pinyin": "wàn",
-      "meaning_vi": "vạn, mười nghìn"
+      "meaning_vi": "vạn, mười nghìn",
+      "unit": null
     },
     {
       "hanzi": "一百",
       "pinyin": "yī bǎi",
-      "meaning_vi": "một trăm"
+      "meaning_vi": "một trăm",
+      "unit": null
     },
     {
       "hanzi": "一千",
       "pinyin": "yī qiān",
-      "meaning_vi": "một nghìn"
+      "meaning_vi": "một nghìn",
+      "unit": null
     },
     {
       "hanzi": "一万",
       "pinyin": "yī wàn",
-      "meaning_vi": "mười nghìn"
+      "meaning_vi": "mười nghìn",
+      "unit": null
     },
     {
       "hanzi": "十三",
       "pinyin": "shí sān",
-      "meaning_vi": "mười ba"
+      "meaning_vi": "mười ba",
+      "unit": null
     },
     {
       "hanzi": "少",
       "pinyin": "shǎo",
-      "meaning_vi": "ít, thiếu"
+      "meaning_vi": "ít, thiếu",
+      "unit": null
     },
     {
       "hanzi": "想",
       "pinyin": "xiǎng",
-      "meaning_vi": "muốn; nghĩ, nhớ"
+      "meaning_vi": "muốn; nghĩ, nhớ",
+      "unit": null
     },
     {
       "hanzi": "东西",
       "pinyin": "dōngxi",
-      "meaning_vi": "đồ vật, đồ đạc"
+      "meaning_vi": "đồ vật, đồ đạc",
+      "unit": null
     },
     {
       "hanzi": "衣服",
       "pinyin": "yīfu",
-      "meaning_vi": "quần áo"
+      "meaning_vi": "quần áo",
+      "unit": null
     },
     {
       "hanzi": "件",
       "pinyin": "jiàn",
-      "meaning_vi": "chiếc, cái (lượng từ cho quần áo, sự việc...)"
+      "meaning_vi": "chiếc, cái (lượng từ cho quần áo, sự việc...)",
+      "unit": null
     },
     {
       "hanzi": "贵",
       "pinyin": "guì",
-      "meaning_vi": "đắt"
+      "meaning_vi": "đắt",
+      "unit": null
     },
     {
       "hanzi": "便宜",
       "pinyin": "piányi",
-      "meaning_vi": "rẻ"
+      "meaning_vi": "rẻ",
+      "unit": null
     },
     {
       "hanzi": "支",
       "pinyin": "zhī",
-      "meaning_vi": "cây, chiếc (lượng từ cho bút và vật dài, mảnh)"
+      "meaning_vi": "cây, chiếc (lượng từ cho bút và vật dài, mảnh)",
+      "unit": null
     },
     {
       "hanzi": "开",
       "pinyin": "kāi",
-      "meaning_vi": "mở, bật"
+      "meaning_vi": "mở, bật",
+      "unit": null
     },
     {
       "hanzi": "这",
       "pinyin": "zhè",
-      "meaning_vi": "này, đây"
+      "meaning_vi": "này, đây",
+      "unit": null
     },
     {
       "hanzi": "那",
       "pinyin": "nà",
-      "meaning_vi": "kia, đó"
+      "meaning_vi": "kia, đó",
+      "unit": null
     },
     {
       "hanzi": "这儿",
       "pinyin": "zhèr",
-      "meaning_vi": "ở đây"
+      "meaning_vi": "ở đây",
+      "unit": null
     },
     {
       "hanzi": "这里",
       "pinyin": "zhèlǐ",
-      "meaning_vi": "ở đây"
+      "meaning_vi": "ở đây",
+      "unit": null
     },
     {
       "hanzi": "那里",
       "pinyin": "nàlǐ",
-      "meaning_vi": "ở kia, ở đó"
+      "meaning_vi": "ở kia, ở đó",
+      "unit": null
     },
     {
       "hanzi": "认识",
       "pinyin": "rènshi",
-      "meaning_vi": "quen biết, nhận biết"
+      "meaning_vi": "quen biết, nhận biết",
+      "unit": null
     },
     {
       "hanzi": "会",
       "pinyin": "huì",
-      "meaning_vi": "biết (do học được); sẽ"
+      "meaning_vi": "biết (do học được); sẽ",
+      "unit": null
     },
     {
       "hanzi": "做",
       "pinyin": "zuò",
-      "meaning_vi": "làm"
+      "meaning_vi": "làm",
+      "unit": null
     },
     {
       "hanzi": "作业",
       "pinyin": "zuòyè",
-      "meaning_vi": "bài tập về nhà"
+      "meaning_vi": "bài tập về nhà",
+      "unit": null
     },
     {
       "hanzi": "了",
       "pinyin": "le",
-      "meaning_vi": "trợ từ chỉ sự hoàn thành hoặc thay đổi trạng thái"
+      "meaning_vi": "trợ từ chỉ sự hoàn thành hoặc thay đổi trạng thái",
+      "unit": null
     },
     {
       "hanzi": "走",
       "pinyin": "zǒu",
-      "meaning_vi": "đi, bước đi; rời đi"
+      "meaning_vi": "đi, bước đi; rời đi",
+      "unit": null
     },
     {
       "hanzi": "上课",
       "pinyin": "shàngkè",
-      "meaning_vi": "vào học, lên lớp"
+      "meaning_vi": "vào học, lên lớp",
+      "unit": null
     },
     {
       "hanzi": "下课",
       "pinyin": "xiàkè",
-      "meaning_vi": "tan học, hết tiết học"
+      "meaning_vi": "tan học, hết tiết học",
+      "unit": null
     },
     {
       "hanzi": "上班",
       "pinyin": "shàngbān",
-      "meaning_vi": "đi làm, vào ca làm"
+      "meaning_vi": "đi làm, vào ca làm",
+      "unit": null
     },
     {
       "hanzi": "下班",
       "pinyin": "xiàbān",
-      "meaning_vi": "tan làm"
+      "meaning_vi": "tan làm",
+      "unit": null
     },
     {
       "hanzi": "回家",
       "pinyin": "huí jiā",
-      "meaning_vi": "về nhà"
+      "meaning_vi": "về nhà",
+      "unit": null
     },
     {
       "hanzi": "我们",
       "pinyin": "wǒmen",
-      "meaning_vi": "chúng tôi, chúng ta"
+      "meaning_vi": "chúng tôi, chúng ta",
+      "unit": null
     },
     {
       "hanzi": "和",
       "pinyin": "hé",
-      "meaning_vi": "và, với"
+      "meaning_vi": "và, với",
+      "unit": null
     },
     {
       "hanzi": "跟",
       "pinyin": "gēn",
-      "meaning_vi": "với, cùng"
+      "meaning_vi": "với, cùng",
+      "unit": null
     },
     {
       "hanzi": "一起",
       "pinyin": "yìqǐ",
-      "meaning_vi": "cùng nhau"
+      "meaning_vi": "cùng nhau",
+      "unit": null
     },
     {
       "hanzi": "没事",
       "pinyin": "méi shì",
-      "meaning_vi": "không sao, không có việc gì"
+      "meaning_vi": "không sao, không có việc gì",
+      "unit": null
     },
     {
       "hanzi": "谁",
       "pinyin": "shéi",
-      "meaning_vi": "ai"
+      "meaning_vi": "ai",
+      "unit": null
     },
     {
       "hanzi": "饭",
       "pinyin": "fàn",
-      "meaning_vi": "cơm, bữa ăn"
+      "meaning_vi": "cơm, bữa ăn",
+      "unit": null
     },
     {
       "hanzi": "早饭",
       "pinyin": "zǎofàn",
-      "meaning_vi": "bữa sáng"
+      "meaning_vi": "bữa sáng",
+      "unit": null
     },
     {
       "hanzi": "午饭",
       "pinyin": "wǔfàn",
-      "meaning_vi": "bữa trưa"
+      "meaning_vi": "bữa trưa",
+      "unit": null
     },
     {
       "hanzi": "晚饭",
       "pinyin": "wǎnfàn",
-      "meaning_vi": "bữa tối"
+      "meaning_vi": "bữa tối",
+      "unit": null
     },
     {
       "hanzi": "菜",
       "pinyin": "cài",
-      "meaning_vi": "rau; món ăn"
+      "meaning_vi": "rau; món ăn",
+      "unit": null
     },
     {
       "hanzi": "鸡蛋",
       "pinyin": "jīdàn",
-      "meaning_vi": "trứng gà"
+      "meaning_vi": "trứng gà",
+      "unit": null
     },
     {
       "hanzi": "水果",
       "pinyin": "shuǐguǒ",
-      "meaning_vi": "trái cây"
+      "meaning_vi": "trái cây",
+      "unit": null
     },
     {
       "hanzi": "苹果",
       "pinyin": "píngguǒ",
-      "meaning_vi": "quả táo"
+      "meaning_vi": "quả táo",
+      "unit": null
     },
     {
       "hanzi": "手机",
       "pinyin": "shǒujī",
-      "meaning_vi": "điện thoại di động"
+      "meaning_vi": "điện thoại di động",
+      "unit": null
     },
     {
       "hanzi": "水",
       "pinyin": "shuǐ",
-      "meaning_vi": "nước"
+      "meaning_vi": "nước",
+      "unit": null
     },
     {
       "hanzi": "奶茶",
       "pinyin": "nǎichá",
-      "meaning_vi": "trà sữa"
+      "meaning_vi": "trà sữa",
+      "unit": null
     },
     {
       "hanzi": "酒",
       "pinyin": "jiǔ",
-      "meaning_vi": "rượu; đồ uống có cồn"
+      "meaning_vi": "rượu; đồ uống có cồn",
+      "unit": null
     },
     {
       "hanzi": "卖",
       "pinyin": "mài",
-      "meaning_vi": "bán"
+      "meaning_vi": "bán",
+      "unit": null
     },
     {
       "hanzi": "喜欢",
       "pinyin": "xǐhuan",
-      "meaning_vi": "thích"
+      "meaning_vi": "thích",
+      "unit": null
     },
     {
       "hanzi": "没",
       "pinyin": "méi",
-      "meaning_vi": "không, chưa"
+      "meaning_vi": "không, chưa",
+      "unit": null
     },
     {
       "hanzi": "是",
       "pinyin": "shì",
-      "meaning_vi": "là"
+      "meaning_vi": "là",
+      "unit": null
     },
     {
       "hanzi": "有",
       "pinyin": "yǒu",
-      "meaning_vi": "có"
+      "meaning_vi": "có",
+      "unit": null
     },
     {
       "hanzi": "儿子",
       "pinyin": "érzi",
-      "meaning_vi": "con trai"
+      "meaning_vi": "con trai",
+      "unit": null
     },
     {
       "hanzi": "女儿",
       "pinyin": "nǚ’ér",
-      "meaning_vi": "con gái"
+      "meaning_vi": "con gái",
+      "unit": null
     },
     {
       "hanzi": "孩子",
       "pinyin": "háizi",
-      "meaning_vi": "con cái, trẻ em"
+      "meaning_vi": "con cái, trẻ em",
+      "unit": null
     },
     {
       "hanzi": "家人",
       "pinyin": "jiārén",
-      "meaning_vi": "người nhà, gia đình"
+      "meaning_vi": "người nhà, gia đình",
+      "unit": null
     },
     {
       "hanzi": "朋友",
       "pinyin": "péngyou",
-      "meaning_vi": "bạn bè"
+      "meaning_vi": "bạn bè",
+      "unit": null
     },
     {
       "hanzi": "大家",
       "pinyin": "dàjiā",
-      "meaning_vi": "mọi người"
+      "meaning_vi": "mọi người",
+      "unit": null
     },
     {
       "hanzi": "它",
       "pinyin": "tā",
-      "meaning_vi": "nó (chỉ vật hoặc động vật)"
+      "meaning_vi": "nó (chỉ vật hoặc động vật)",
+      "unit": null
     }
   ]
 }
