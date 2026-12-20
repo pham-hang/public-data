@@ -8,14 +8,18 @@
     "hanzi",
     "pinyin",
     "meaning_vi",
-    "unit"
+    "unit",
+    "example_zh",
+    "example_vi"
   ],
   "entries": [
     {
       "hanzi": "你好",
       "pinyin": "nǐ hǎo",
       "meaning_vi": "chào anh/chị/bạn...",
-      "unit": 1
+      "unit": 1,
+      "example_zh": "老师，你好！",
+      "example_vi": "Em chào thầy/cô!"
     },
     {
       "hanzi": "你",
@@ -51,7 +55,9 @@
       "hanzi": "谢谢",
       "pinyin": "xièxie",
       "meaning_vi": "cảm ơn",
-      "unit": 1
+      "unit": 1,
+      "example_zh": "谢谢你帮我。",
+      "example_vi": "Cảm ơn bạn đã giúp mình."
     },
     {
       "hanzi": "不客气",
@@ -75,13 +81,17 @@
       "hanzi": "再见",
       "pinyin": "zàijiàn",
       "meaning_vi": "tạm biệt",
-      "unit": 1
+      "unit": 1,
+      "example_zh": "明天见，再见！",
+      "example_vi": "Mai gặp lại, tạm biệt!"
     },
     {
       "hanzi": "请",
       "pinyin": "qǐng",
       "meaning_vi": "mời, xin mời",
-      "unit": 1
+      "unit": 1,
+      "example_zh": "请坐。",
+      "example_vi": "Mời ngồi."
     },
     {
       "hanzi": "进",
@@ -129,25 +139,33 @@
       "hanzi": "忙",
       "pinyin": "máng",
       "meaning_vi": "bận",
-      "unit": 2
+      "unit": 2,
+      "example_zh": "我今天很忙。",
+      "example_vi": "Hôm nay mình rất bận."
     },
     {
       "hanzi": "累",
       "pinyin": "lèi",
       "meaning_vi": "mệt",
-      "unit": 2
+      "unit": 2,
+      "example_zh": "我有点儿累。",
+      "example_vi": "Mình hơi mệt."
     },
     {
       "hanzi": "饿",
       "pinyin": "è",
       "meaning_vi": "đói",
-      "unit": 2
+      "unit": 2,
+      "example_zh": "你饿了吗？",
+      "example_vi": "Bạn đói chưa?"
     },
     {
       "hanzi": "渴",
       "pinyin": "kě",
       "meaning_vi": "khát",
-      "unit": 2
+      "unit": 2,
+      "example_zh": "我渴了。",
+      "example_vi": "Mình khát rồi."
     },
     {
       "hanzi": "吗",
@@ -189,7 +207,9 @@
       "hanzi": "妈妈",
       "pinyin": "māma",
       "meaning_vi": "mẹ",
-      "unit": 2
+      "unit": 2,
+      "example_zh": "妈妈在家。",
+      "example_vi": "Mẹ ở nhà."
     },
     {
       "hanzi": "都",
@@ -219,7 +239,9 @@
       "hanzi": "姐姐",
       "pinyin": "jiějie",
       "meaning_vi": "chị gái",
-      "unit": 2
+      "unit": 2,
+      "example_zh": "我姐姐在上班。",
+      "example_vi": "Chị mình đang làm việc."
     },
     {
       "hanzi": "她",
@@ -243,7 +265,9 @@
       "hanzi": "吃",
       "pinyin": "chī",
       "meaning_vi": "ăn",
-      "unit": 3
+      "unit": 3,
+      "example_zh": "你想吃什么？",
+      "example_vi": "Bạn muốn ăn gì?"
     },
     {
       "hanzi": "什么",
@@ -261,13 +285,17 @@
       "hanzi": "米饭",
       "pinyin": "mǐfàn",
       "meaning_vi": "cơm",
-      "unit": 3
+      "unit": 3,
+      "example_zh": "我中午吃米饭。",
+      "example_vi": "Trưa mình ăn cơm."
     },
     {
       "hanzi": "面条",
       "pinyin": "miàntiáo",
       "meaning_vi": "mì sợi",
-      "unit": 3
+      "unit": 3,
+      "example_zh": "我喜欢吃面条。",
+      "example_vi": "Mình thích ăn mì."
     },
     {
       "hanzi": "面包",
@@ -285,7 +313,9 @@
       "hanzi": "喝",
       "pinyin": "hē",
       "meaning_vi": "uống",
-      "unit": 3
+      "unit": 3,
+      "example_zh": "我想喝茶。",
+      "example_vi": "Mình muốn uống trà."
     },
     {
       "hanzi": "啤酒",
@@ -297,13 +327,17 @@
       "hanzi": "茶",
       "pinyin": "chá",
       "meaning_vi": "trà",
-      "unit": 3
+      "unit": 3,
+      "example_zh": "这杯茶很香。",
+      "example_vi": "Ly trà này rất thơm."
     },
     {
       "hanzi": "咖啡",
       "pinyin": "kāfēi",
       "meaning_vi": "cà phê",
-      "unit": 3
+      "unit": 3,
+      "example_zh": "我要一杯咖啡。",
+      "example_vi": "Cho mình một ly cà phê."
     },
     {
       "hanzi": "矿泉水",
@@ -315,19 +349,25 @@
       "hanzi": "牛奶",
       "pinyin": "niúnǎi",
       "meaning_vi": "sữa bò",
-      "unit": 3
+      "unit": 3,
+      "example_zh": "你喝牛奶吗？",
+      "example_vi": "Bạn có uống sữa không?"
     },
     {
       "hanzi": "买",
       "pinyin": "mǎi",
       "meaning_vi": "mua",
-      "unit": 3
+      "unit": 3,
+      "example_zh": "我去买水果。",
+      "example_vi": "Mình đi mua trái cây."
     },
     {
       "hanzi": "词典",
       "pinyin": "cídiǎn",
       "meaning_vi": "từ điển",
-      "unit": 3
+      "unit": 3,
+      "example_zh": "这是我的词典。",
+      "example_vi": "Đây là từ điển của mình."
     },
     {
       "hanzi": "本子",
@@ -351,7 +391,9 @@
       "hanzi": "书包",
       "pinyin": "shūbāo",
       "meaning_vi": "cặp sách",
-      "unit": 3
+      "unit": 3,
+      "example_zh": "书在书包里。",
+      "example_vi": "Sách ở trong cặp."
     },
     {
       "hanzi": "可口可乐",
@@ -381,7 +423,9 @@
       "hanzi": "多少",
       "pinyin": "duōshao",
       "meaning_vi": "bao nhiêu",
-      "unit": 4
+      "unit": 4,
+      "example_zh": "这本书多少钱？",
+      "example_vi": "Cuốn sách này giá bao nhiêu?"
     },
     {
       "hanzi": "一",
@@ -513,7 +557,9 @@
       "hanzi": "图书馆",
       "pinyin": "túshūguǎn",
       "meaning_vi": "thư viện",
-      "unit": 5
+      "unit": 5,
+      "example_zh": "我在图书馆看书。",
+      "example_vi": "Mình đọc sách ở thư viện."
     },
     {
       "hanzi": "在",
@@ -543,7 +589,9 @@
       "hanzi": "食堂",
       "pinyin": "shítáng",
       "meaning_vi": "nhà ăn",
-      "unit": 5
+      "unit": 5,
+      "example_zh": "我们去食堂吃饭。",
+      "example_vi": "Chúng mình đi ăn ở căn tin."
     },
     {
       "hanzi": "留学生",
@@ -555,7 +603,9 @@
       "hanzi": "宿舍",
       "pinyin": "sùshè",
       "meaning_vi": "ký túc xá",
-      "unit": 5
+      "unit": 5,
+      "example_zh": "她在宿舍。",
+      "example_vi": "Cô ấy ở ký túc xá."
     },
     {
       "hanzi": "办公室",
@@ -579,7 +629,9 @@
       "hanzi": "邮局",
       "pinyin": "yóujú",
       "meaning_vi": "bưu điện",
-      "unit": 5
+      "unit": 5,
+      "example_zh": "邮局在哪儿？",
+      "example_vi": "Bưu điện ở đâu?"
     },
     {
       "hanzi": "知道",
@@ -591,13 +643,17 @@
       "hanzi": "银行",
       "pinyin": "yínháng",
       "meaning_vi": "ngân hàng",
-      "unit": 5
+      "unit": 5,
+      "example_zh": "银行就在这里。",
+      "example_vi": "Ngân hàng ở ngay đây."
     },
     {
       "hanzi": "医院",
       "pinyin": "yīyuàn",
       "meaning_vi": "bệnh viện",
-      "unit": 5
+      "unit": 5,
+      "example_zh": "这附近有医院吗？",
+      "example_vi": "Gần đây có bệnh viện không?"
     },
     {
       "hanzi": "商店",
@@ -771,7 +827,9 @@
       "hanzi": "上课",
       "pinyin": "shàngkè",
       "meaning_vi": "vào học, lên lớp",
-      "unit": 5
+      "unit": 5,
+      "example_zh": "我们八点上课。",
+      "example_vi": "Chúng mình vào học lúc 8 giờ."
     },
     {
       "hanzi": "下课",
@@ -795,7 +853,9 @@
       "hanzi": "回家",
       "pinyin": "huí jiā",
       "meaning_vi": "về nhà",
-      "unit": 5
+      "unit": 5,
+      "example_zh": "我下班就回家。",
+      "example_vi": "Tan làm là mình về nhà."
     },
     {
       "hanzi": "我们",
@@ -819,7 +879,9 @@
       "hanzi": "一起",
       "pinyin": "yìqǐ",
       "meaning_vi": "cùng nhau",
-      "unit": 4
+      "unit": 4,
+      "example_zh": "我们一起去吧！",
+      "example_vi": "Mình cùng đi nhé!"
     },
     {
       "hanzi": "没事",
@@ -963,7 +1025,9 @@
       "hanzi": "朋友",
       "pinyin": "péngyou",
       "meaning_vi": "bạn bè",
-      "unit": 2
+      "unit": 2,
+      "example_zh": "她是我的朋友。",
+      "example_vi": "Cô ấy là bạn mình."
     },
     {
       "hanzi": "大家",
@@ -976,6 +1040,14 @@
       "pinyin": "tā",
       "meaning_vi": "nó (chỉ vật hoặc động vật)",
       "unit": 2
+    },
+    {
+      "hanzi": "对面",
+      "pinyin": "duìmiàn",
+      "meaning_vi": "đối diện",
+      "unit": 11,
+      "example_zh": "邮局在银行对面。",
+      "example_vi": "Bưu điện ở đối diện ngân hàng."
     }
   ]
 }
